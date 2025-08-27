@@ -1,0 +1,78 @@
+site_name: My Tranzact Guides # Your website title
+site_url: https://tranzact-guide.onrender.com # IMPORTANT: Update this after your Vercel site is live!
+
+# This tells MkDocs where your Markdown source files are located.
+# '.' means the Markdown files are in the same directory as mkdocs.yml
+docs_dir: docs/
+
+nav:
+  - Home: index.md
+  - All Modules:
+    - 'Google Steps': Google Steps.md
+    - 'Google': Google.md
+    
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+
+plugins:
+  - search
+  - awesome-pages
+  - obsidian-bridge:
+      convert_wikilinks: true
+      convert_callouts: true
+      convert_tags: true
+      convert_embeds: true
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - abbr
+  - attr_list
+  - footnotes
+  - md_in_html
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+  - extra
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.critic
+  - pymdownx.tilde
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - meta # Crucial for parsing your YAML front matter (meta tags)
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/AIAllyIndia # REPLACE with your GitHub username!

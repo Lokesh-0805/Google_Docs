@@ -1,0 +1,6 @@
+.obsidian/
+site/
+venv/
+.DS_Store
+.trash/
+site/
